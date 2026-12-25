@@ -4,8 +4,10 @@
 
 ---
 
-## 🌐 الرابط المباشر للموقع (GitHub Pages)
-👉 **[https://hamodeiraqi.github.io/hamodeiraqi/](https://hamodeiraqi.github.io/hamodeiraqi/)**
+## 🌐 الروابط المباشرة للموقع (GitHub Pages)
+- **النسخة العربية:** 👉 **[https://hamodeiraqi.github.io/hamodeiraqi/](https://hamodeiraqi.github.io/hamodeiraqi/)**
+- **النسخة الكردية (سۆرانی):** 👉 **[https://hamodeiraqi.github.io/hamodeiraqi/cv-ku.html](https://hamodeiraqi.github.io/hamodeiraqi/cv-ku.html)**
+- **النسخة الإنجليزية (English):** 👉 **[https://hamodeiraqi.github.io/hamodeiraqi/cv-en.html](https://hamodeiraqi.github.io/hamodeiraqi/cv-en.html)**
 
 ---
 
@@ -29,8 +31,10 @@
 ---
 
 ## 📁 محتويات المستودع
-- `index.html`: الصفحة الرئيسية للسيرة الذاتية الرقمية.
-- `Mohammed_Gafoor_CV.pdf`: النسخة التنفيذية الجاهزة بصيغة PDF فائقة الجودة.
+- `index.html`: الصفحة الرئيسية للسيرة الذاتية الرقمية (العربية).
+- `cv-ku.html`: النسخة الكردية السوراني للسيرة الذاتية (کوردی سۆرانی).
+- `cv-en.html`: النسخة الإنجليزية للسيرة الذاتية (English).
+- `Mohammed_Gafoor_CV.pdf` & `Mohammed_Gafoor_CV_EN.pdf`: النسخ التنفيذية الجاهزة بصيغة PDF فائقة الجودة.
 - `profile.jpg`: الصورة الشخصية الرسمية.
 - `qrcode.png` & `qrcode.svg`: ملفات الباركود الرقمي عالية الدقة.
 - `.nojekyll`: إعدادات النشر على GitHub Pages.
