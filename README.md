@@ -5,7 +5,7 @@
 ---
 
 ## 🌐 الرابط المباشر للموقع (GitHub Pages)
-👉 **[https://hamodeiraqi.github.io/MohammedGafoor/](https://hamodeiraqi.github.io/MohammedGafoor/)**
+👉 **[https://hamodeiraqi.github.io/hamodeiraqi/](https://hamodeiraqi.github.io/hamodeiraqi/)**
 
 ---
 
